@@ -1,0 +1,10 @@
+services:
+  luxe-store:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: luxe-store:latest
+    container_name: luxe-store
+    ports:
+      - '8080:80'
+    restart: unless-stopped
